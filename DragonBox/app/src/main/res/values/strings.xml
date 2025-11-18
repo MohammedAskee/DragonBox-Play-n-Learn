@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">DragonBox</string>
+    <string name="developer">Developed By</string>
+    <string name="team_1">Mohammed Askee</string>
+    <string name="team_2">Abdhur Rahman</string>
+    <string name="team_3">Sumaiya</string>
+    <string name="img_desc">DragonBox</string>
+    <string name="skip">Skip >></string>
+
+    <string name="intro_one">Welcome Kiddo!</string>
+    <string name="intro_two">DragonBox is a platform\nfor kids to learn by\nplaying games provided...</string>
+
+    <!-- ... other resources ... -->
+
+    <string-array name="questions">
+        <item>Question 1?</item>
+        <item>Question 2?</item>
+        <item>Question 3?</item>
+        <!-- Add more questions here -->
+    </string-array>
+
+    <string-array name="options_1">
+        <item>Option 1 for Question 1</item>
+        <item>Option 1 for Question 2</item>
+        <item>Option 1 for Question 3</item>
+        <!-- Add more options here -->
+    </string-array>
+
+    <string-array name="options_2">
+        <item>Option 1 for Question 1</item>
+        <item>Option 1 for Question 2</item>
+        <item>Option 1 for Question 3</item>
+        <!-- Add more options here -->
+    </string-array>
+
+    <string-array name="options_3">
+        <item>Option 1 for Question 1</item>
+        <item>Option 1 for Question 2</item>
+        <item>Option 1 for Question 3</item>
+        <!-- Add more options here -->
+    </string-array>
+
+    <string-array name="options_4">
+        <item>Option 1 for Question 1</item>
+        <item>Option 1 for Question 2</item>
+        <item>Option 1 for Question 3</item>
+        <!-- Add more options here -->
+    </string-array>
+
+    <!-- Add arrays for options_2, options_3, and options_4 -->
+
+    <string-array name="correct_answers">
+        <item>2</item> <!-- Correct option index for Question 1 -->
+        <item>3</item> <!-- Correct option index for Question 2 -->
+        <item>1</item> <!-- Correct option index for Question 3 -->
+        <!-- Add more correct answers here -->
+    </string-array>
+
+</resources>
